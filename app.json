@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Pixel Pulse",
+    "slug": "pixel-pulse",
+    "scheme": "mygalleryapp",
+    "platforms": ["ios", "android", "web"],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "49.0.0",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.pixelpulse.pixelpulse"
+    },
+    "android": {
+      "package": "com.pixelpulse.pixelpulse",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/placeholder.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./src/assets/placeholder.png"
+    }
+  }
+}
